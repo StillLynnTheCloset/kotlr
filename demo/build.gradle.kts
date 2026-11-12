@@ -1,16 +1,16 @@
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
+plugins {
+    alias(libs.plugins.org.jetbrains.kotlin.jvm)
+    alias(libs.plugins.org.jetbrains.kotlin.kapt)
+    alias(libs.plugins.org.jlleitschuh.gradle.ktlint)
+}
+
 buildscript {
     repositories {
         mavenCentral()
         jcenter()
     }
-}
-
-plugins {
-    id("org.jetbrains.kotlin.jvm")
-    id("org.jetbrains.kotlin.kapt")
-    id("org.jlleitschuh.gradle.ktlint")
 }
 
 group = properties["ARTIFACT_PACKAGE"] as String
@@ -33,11 +33,11 @@ repositories {
 dependencies {
     implementation(project(":lib"))
 
-    implementation(Kotlin.stdlib)
-    implementation(KotlinX.coroutines.core)
+    implementation(libs.kotlin.stdlib)
+    implementation(libs.kotlinx.coroutines.core)
 
-    kapt(Square.moshi.kotlinCodegen)
-    implementation(Square.moshi)
+    kapt(libs.moshi.codegen)
+    implementation(libs.moshi)
 }
 
 ktlint {

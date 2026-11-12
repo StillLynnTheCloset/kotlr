@@ -8,9 +8,9 @@ buildscript {
 }
 
 plugins {
-    id("org.jetbrains.kotlin.jvm")
-    id("org.jetbrains.kotlin.kapt")
-    id("org.jlleitschuh.gradle.ktlint")
+    alias(libs.plugins.org.jetbrains.kotlin.jvm)
+    alias(libs.plugins.org.jetbrains.kotlin.kapt)
+    alias(libs.plugins.org.jlleitschuh.gradle.ktlint)
     id("idea")
     id("maven-publish")
 }
@@ -35,23 +35,22 @@ repositories {
 }
 
 dependencies {
-    implementation(Kotlin.stdlib)
-    implementation(KotlinX.coroutines.core)
+    implementation(libs.kotlinx.coroutines.core)
 
-    kapt(Square.moshi.kotlinCodegen)
-    implementation(Square.moshi)
-    implementation(JakeWharton.moshi.shimo)
+    kapt(libs.moshi.codegen)
+    implementation(libs.moshi)
+    implementation(libs.shimo)
 
-    implementation(Square.retrofit2.retrofit)
-    implementation(Square.retrofit2.converter.scalars)
-    implementation(Square.retrofit2.converter.moshi)
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.scalars)
+    implementation(libs.retrofit.moshi)
 
-    implementation(Square.okHttp3.okHttp)
-    implementation(Square.okHttp3.loggingInterceptor)
+    implementation(libs.okhttp)
+    implementation(libs.okhttp.logging)
     implementation(libs.okhttp.signpost)
     implementation(libs.signpost.core)
 
-    testImplementation(Testing.junit4)
+    testImplementation(libs.junit)
 }
 
 idea {
