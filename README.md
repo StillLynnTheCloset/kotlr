@@ -222,21 +222,21 @@ fun minimalExample() = runBlocking {
 
 #### New Functionality ####
 
-  * Add support for Blog.showFollowAction, Blog.members, Blog.themeId, and Blog.shareReplies
-  * Add support for BlogAccessories.activeBadges, BlogAccessories.badges, and BlogAccessories.interationBadgeIconLimit
-  * Add support for BlogAccessoryProduct.urls and BlogAccessoryProduct.destinationUrl
-  * Add support for BlogAccessoryProductGroup.OnePiece and BlogAccessoryProductGroup.Staff
-  * Add support for Media.accessories
-  * Add support for MilestoneLikeNotification and NoteMentionNotification
-  * Add support for NoteData.TipNote and NoteData.avatarUrl
-  * Add support for Notification.id, Notification.unread, Notification.muted, and Notification.canMute
-  * Add support for Post.muteEndTimestamp, Post.canMute, Post.interactabilityBlaze, Post.isBlazed, Post.isBlazePending, Post.canBlaze, Post.canIgnite, Post.publishOn, Post.parentPostUrl, Post.authorBlog, Post.postAuthorAvatar, Post.headerCta, Post.reblogDisabledReason, and Post.isBrandSafe
-  * Add support for Post.QueueState.Scheduled
-  * Add support for Post.Type.Poll which is used by SubmissionTerms.acceptedTypes
-  * Add support for RequestQueryParameters.prevOffsets and RequestQueryParameters.tag
-  * Add support for SubmissionTerms.customTermsLabel
-  * Add support for User.communities
-  * Add support for VideoContent.duration
+  * Add support for `Blog.showFollowAction`, `Blog.members`, `Blog.themeId`, and `Blog.shareReplies`
+  * Add support for `BlogAccessories.activeBadges`, `BlogAccessories.badges`, and `BlogAccessories.interationBadgeIconLimit`
+  * Add support for `BlogAccessoryProduct.urls` and `BlogAccessoryProduct.destinationUrl`
+  * Add support for `BlogAccessoryProductGroup.OnePiece` and `BlogAccessoryProductGroup.Staff`
+  * Add support for `Media.accessories`
+  * Add support for `MilestoneLikeNotification` and `NoteMentionNotification`
+  * Add support for `NoteData.TipNote` and `NoteData.avatarUrl`
+  * Add support for `Notification.id`, `Notification.unread`, `Notification.muted`, and `Notification.canMute`
+  * Add support for `Post.muteEndTimestamp`, `Post.canMute`, `Post.interactabilityBlaze`, `Post.isBlazed`, `Post.isBlazePending`, `Post.canBlaze`, `Post.canIgnite`, `Post.publishOn`, `Post.parentPostUrl`, `Post.authorBlog`, `Post.postAuthorAvatar`, `Post.headerCta`, `Post.reblogDisabledReason`, and `Post.isBrandSafe`
+  * Add support for `Post.QueueState.Scheduled`
+  * Add support for `Post.Type.Poll` which is used by `SubmissionTerms.acceptedTypes`
+  * Add support for `RequestQueryParameters.prevOffsets` and `RequestQueryParameters.tag`
+  * Add support for `SubmissionTerms.customTermsLabel`
+  * Add support for `User.communities`
+  * Add support for `VideoContent.duration`
 
 #### Deprecated Functionality ####
 
@@ -244,7 +244,7 @@ fun minimalExample() = runBlocking {
 
 #### Minor Changes ####
 
-  * Improve parsing of PollResults
+  * Improve parsing of `PollResults`
 
 ### 0.10.1 ###
 
@@ -254,10 +254,10 @@ fun minimalExample() = runBlocking {
 
 #### New Functionality ####
 
-  * Add support for polls.getResults and add a small demo function that gets the results of a poll and matches them with the correct prompts
-  * Add support for Blog.canShowBadges
-  * Add support missing properties of Ask Notifications
-  * Add support for Milestone Post notifications
+  * Add support for `polls.getResults` and add a small demo function that gets the results of a poll and matches them with the correct prompts
+  * Add support for `Blog.canShowBadges`
+  * Add support missing properties of `AskNotifications`
+  * Add support for `MilestonePostNotifications`
 
 #### Deprecated Functionality ####
 
