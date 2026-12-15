@@ -202,7 +202,8 @@ fun minimalExample() = runBlocking {
 
 #### New Functionality ####
 
-  * N/A
+  * Added support for `User.isUsingNewWebEditor`
+  *
 
 #### Deprecated Functionality ####
 

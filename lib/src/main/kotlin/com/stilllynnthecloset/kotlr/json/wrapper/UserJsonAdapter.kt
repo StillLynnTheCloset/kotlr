@@ -27,7 +27,7 @@ import kotlin.String
  */
 internal class UserJsonAdapter(moshi: Moshi) : JsonAdapter<User>() {
     private val options: JsonReader.Options =
-        JsonReader.Options.of("blogs", "name", "following", "url", "updated", "likes", "default_post_format", "communities")
+        JsonReader.Options.of("blogs", "name", "following", "url", "updated", "likes", "default_post_format", "communities", "is_using_new_web_editor")
 
     private val nullableListOfBlogAdapter: JsonAdapter<List<Blog>?> =
         moshi.adapter(
@@ -79,6 +79,8 @@ internal class UserJsonAdapter(moshi: Moshi) : JsonAdapter<User>() {
         var defaultPostFormatSet = false
         var communities: List<Community>? = null
         var communitiesSet = false
+        var webEditor: Boolean? = null
+        var webEditorSet = false
         reader.beginObject()
         while (reader.hasNext()) {
             when (reader.selectName(options)) {
@@ -119,6 +121,10 @@ internal class UserJsonAdapter(moshi: Moshi) : JsonAdapter<User>() {
                     communities = nullableListOfCommunityAdapter.fromJson(reader)
                     communitiesSet = true
                 }
+                8 -> {
+                    webEditor = nullableBooleanAdapter.fromJson(reader)
+                    webEditorSet = true
+                }
                 -1 -> {
                     // Unknown name, skip it.
                     reader.skipName()
@@ -138,6 +144,7 @@ internal class UserJsonAdapter(moshi: Moshi) : JsonAdapter<User>() {
             likes = if (likesSet) likes else result.likes,
             defaultPostFormat = if (defaultPostFormatSet) defaultPostFormat else result.defaultPostFormat,
             communities = if (communitiesSet) communities else result.communities,
+            isUsingNewWebEditor = (if (webEditorSet) webEditor else result.isUsingNewWebEditor),
         )
         return result
     }
@@ -169,6 +176,8 @@ internal class UserJsonAdapter(moshi: Moshi) : JsonAdapter<User>() {
         nullablePostFormatAdapter.toJson(writer, value.defaultPostFormat)
         writer.name("communities")
         nullableListOfCommunityAdapter.toJson(writer, value.communities)
+        writer.name("is_using_new_web_editor")
+        nullableBooleanAdapter.toJson(writer, value.isUsingNewWebEditor)
         writer.endObject()
     }
 }

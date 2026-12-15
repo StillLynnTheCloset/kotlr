@@ -38,4 +38,6 @@ public data class User constructor(
     val defaultPostFormat: Post.PostFormat? = null,
     @Json(name = "communities")
     val communities: List<Community>? = null,
+    @Json(name = "is_using_new_web_editor")
+    val isUsingNewWebEditor: Boolean? = null,
 )
