@@ -1,6 +1,7 @@
 package com.stilllynnthecloset.kotlr
 
 import com.squareup.moshi.Moshi
+import com.squareup.moshi.adapters.EnumJsonAdapter
 import com.stilllynnthecloset.kotlr.api.KotlrApi
 import com.stilllynnthecloset.kotlr.api.KotlrApiImpl
 import com.stilllynnthecloset.kotlr.api.KotlrBlogDeleteApiImpl
@@ -20,6 +21,7 @@ import com.stilllynnthecloset.kotlr.json.wrapper.AttributionListJsonAdapter
 import com.stilllynnthecloset.kotlr.json.wrapper.ColorJsonAdapter
 import com.stilllynnthecloset.kotlr.json.wrapper.MediaListJsonAdapter
 import com.stilllynnthecloset.kotlr.json.wrapper.RecommendationReasonJsonAdapter
+import com.stilllynnthecloset.kotlr.types.BlogAccessoryProductGroup
 import com.stilllynnthecloset.kotlr.types.NoteData
 import com.stilllynnthecloset.kotlr.types.Notification
 import com.stilllynnthecloset.kotlr.types.content.Attribution
@@ -49,6 +51,7 @@ public fun Moshi.Builder.addKotlrTypes(): Moshi.Builder = this
     .add(RowBlockLayout.Display.Mode.jsonAdapterFactory)
     .add(NoteData.jsonAdapterFactory)
     .add(Notification.jsonAdapterFactory)
+    .add(BlogAccessoryProductGroup::class.java, EnumJsonAdapter.create(BlogAccessoryProductGroup::class.java).withUnknownFallback(BlogAccessoryProductGroup.Unknown))
     .add(CommaSeparatedStringJsonAdapter())
     .add(ColorJsonAdapter())
     .add(HexColorJsonAdapter())

@@ -32,4 +32,8 @@ public enum class BlogAccessoryProductGroup {
     OnePiece,
     @Json(name = "staff-member-badge")
     Staff,
+    @Json(name = "netflix-dead-boy-badge")
+    NetflixDeadBoy,
+    @Json(name = "unknown")
+    Unknown,
 }

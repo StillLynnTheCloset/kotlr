@@ -40,6 +40,7 @@ dependencies {
     kapt(libs.moshi.codegen)
     implementation(libs.moshi)
     implementation(libs.shimo)
+    implementation(libs.moshi.adapters)
 
     implementation(libs.retrofit)
     implementation(libs.retrofit.scalars)
