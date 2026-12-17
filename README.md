@@ -1,4 +1,4 @@
-[![version](https://img.shields.io/static/v1?label=Version&message=0.11.0&color=brightgreen)]()
+[![version](https://img.shields.io/static/v1?label=Version&message=0.12.0&color=brightgreen)]()
 [![Build Status](https://travis-ci.com/stilllynnthecloset/kotlr.svg?branch=develop)](https://travis-ci.com/stilllynnthecloset/kotlr)
 [![ktlint](https://img.shields.io/badge/code%20style-%E2%9D%A4-FF4081.svg)](https://ktlint.github.io/)
 
@@ -77,7 +77,7 @@ to your project's `repositories` block.
 
 Then add
 ```groovy
-implementation 'com.stilllynnthecloset:kotlr:0.11.0'
+implementation 'com.stilllynnthecloset:kotlr:0.12.0'
 ```
 to your module's `dependencies` block.
 
@@ -96,7 +96,7 @@ to your project's `repositories` block.
 
 Then add
 ```kotlin
-implementation("com.stilllynnthecloset:kotlr:0.11.0")
+implementation("com.stilllynnthecloset:kotlr:0.12.0")
 ```
 to your module's `dependencies` block.
 
@@ -202,8 +202,27 @@ fun minimalExample() = runBlocking {
 
 #### New Functionality ####
 
-  * Added support for `User.isUsingNewWebEditor`
-  *
+  * N/A
+
+#### Deprecated Functionality ####
+
+  * N/A
+
+#### Minor Changes ####
+
+  * N/A
+
+### 0.12.0 ###
+
+#### Breaking Changes ####
+
+  * N/A
+
+#### New Functionality ####
+
+  * Add support for `User.isUsingNewWebEditor`
+  * Add support for `BlogAccessoryProductGroup.NetflixDeadBoy`
+  * Don't crash when encountering unknown value of `BlogAccessoryProductGroup`
 
 #### Deprecated Functionality ####
 
